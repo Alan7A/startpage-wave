@@ -29,7 +29,8 @@ document.addEventListener("keydown", function (event) {
     i: "https://www.instagram.com/",
     m: "https://meet.google.com/landing?authuser=2",
     r: "https://www.reddit.com/",
-    d: "https://discord.com/channels/@me"
+    d: "https://discord.com/channels/@me",
+    l: "http://medtrainer.local.com/"
   };
 
   const key = event.key.toLowerCase();
